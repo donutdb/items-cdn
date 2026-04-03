@@ -1,4 +1,4 @@
-# donutdb-items-cdn
+# donutdb/items-cdn
 Production: https://items-common-cdn1.donutdb.net/
 
 ## Build
